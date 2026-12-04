@@ -80,3 +80,11 @@ def test_errors(code, msg):
 def test_404_is_empty():
     respx.get("https://a/api/offers/9").mock(return_value=httpx.Response(404))
     assert MiraklClient({"a": Marketplace("a", "https://a", "k")}).get("/api/offers/9") == {}
+
+
+def test_unreachable_url_is_a_plain_error():
+    c = MiraklClient({"m": Marketplace("m", "https://nope.example.mirakl.net", "k")}, keep_pii=False)
+    with respx.mock() as mock:
+        mock.get(url__startswith="https://nope").mock(side_effect=httpx.ConnectError("dns"))
+        with pytest.raises(MiraklError, match="cannot reach"):
+            c.get("/api/account")

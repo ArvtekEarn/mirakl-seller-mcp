@@ -112,8 +112,13 @@ class MiraklClient:
             clean[k] = v
         if m.shop_id and "shop_id" not in clean:
             clean["shop_id"] = m.shop_id
-        r = self.http.get(f"{m.url}{path}", params=clean,
-                          headers={"Authorization": m.api_key, "Accept": "application/json"})
+        try:
+            r = self.http.get(f"{m.url}{path}", params=clean,
+                              headers={"Authorization": m.api_key, "Accept": "application/json"})
+        except httpx.HTTPError as e:
+            raise MiraklError(f"{m.name}: cannot reach {m.url} ({type(e).__name__}). "
+                              "Check the URL: it is your marketplace's Mirakl address, e.g. "
+                              "https://xxxx.mirakl.net.") from None
         if r.status_code == 401:
             raise MiraklError(f"{m.name}: API key refused (401). Create a new key in the back office.")
         if r.status_code == 403:
