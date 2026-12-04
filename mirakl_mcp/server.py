@@ -101,11 +101,13 @@ def list_returns(marketplace: str | None = None, return_state: str | None = None
                  created_from: str | None = None, created_to: str | None = None,
                  order_commercial_id: str | None = None, limit: int = 50,
                  page_token: str | None = None) -> dict:
-    """Returns with reasons and states (RT11). Page with next_page_token from the response."""
+    """Returns with reasons and states, newest first (RT11). limit <= 100.
+    Page with next_page_token from the response."""
     return client().get("/api/returns", {
         "return_state": return_state, "return_creation_date_from": created_from,
         "return_creation_date_to": created_to, "order_commercial_id": order_commercial_id,
-        "limit": limit, "page_token": page_token}, marketplace=marketplace)
+        "sort": "date_created,DESC", "limit": min(limit, 100), "page_token": page_token},
+        marketplace=marketplace)
 
 
 @mcp.tool()
@@ -117,7 +119,8 @@ def list_message_threads(marketplace: str | None = None, updated_since: str | No
     entity_type MMP_ORDER + entity_id = an order id narrows to one order."""
     return client().get("/api/inbox/threads", {
         "updated_since": updated_since, "entity_type": entity_type, "entity_id": entity_id,
-        "with_messages": with_messages, "limit": limit, "page_token": page_token},
+        "with_messages": with_messages, "limit": min(limit, 100),
+        "page_token": page_token},
         marketplace=marketplace)
 
 
@@ -131,21 +134,24 @@ def get_message_thread(thread_id: str, marketplace: str | None = None) -> dict:
 def list_accounting_documents(marketplace: str | None = None, start_date: str | None = None,
                               end_date: str | None = None, payment_status: str | None = None,
                               max: int = 50, offset: int = 0) -> dict:
-    """Invoices and credit notes from the operator: commission, fees, payouts (IV01).
+    """Invoices and credit notes from the operator, newest first: commission, fees, payouts (IV01).
     If the marketplace uses Enhanced Seller Invoicing, use list_billing_cycles instead."""
     return client().get("/api/invoices", {"start_date": start_date, "end_date": end_date,
                                           "payment_status": payment_status,
+                                          "sort": "dateCreated", "order": "desc",
                                           "max": min(max, 100), "offset": offset},
                         marketplace=marketplace)
 
 
 @mcp.tool()
 def list_billing_cycles(marketplace: str | None = None, start_date: str | None = None,
-                        end_date: str | None = None) -> dict:
-    """Seller billing cycles and payout states (SBC11)."""
-    return client().get("/api/seller-billing-cycles", {"start_date": start_date,
-                                                       "end_date": end_date},
-                        marketplace=marketplace)
+                        end_date: str | None = None, limit: int = 20,
+                        page_token: str | None = None) -> dict:
+    """Seller billing cycles and payout states, newest first (SBC11). limit <= 100.
+    Page with next_page_token from the response."""
+    return client().get("/api/seller-billing-cycles", {
+        "start_date": start_date, "end_date": end_date, "sort": "dateCreated,DESC",
+        "limit": min(limit, 100), "page_token": page_token}, marketplace=marketplace)
 
 
 @mcp.tool()

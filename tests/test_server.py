@@ -46,6 +46,16 @@ def test_every_tool_hits_a_spec_get_with_known_params():
             assert _matches(SPEC[op]["path"], req.url.path), (tool, req.url.path)
             unknown = set(req.url.params) - set(SPEC[op]["query"]) - GENERIC
             assert not unknown, (tool, unknown)
+            # Mirakl's docs name each op's paging style; the other style's params would be ignored.
+            sent = set(req.url.params)
+            if SPEC[op]["pagination"] == "seek":
+                assert not sent & {"max", "offset", "order"}, (tool, sent)
+            elif SPEC[op]["pagination"] == "offset":
+                assert not sent & {"limit", "page_token"}, (tool, sent)
+            else:
+                assert not sent & {"max", "offset", "limit", "page_token"}, (tool, sent)
+            if "sort" in req.url.params and SPEC[op]["pagination"] == "seek":
+                assert re.fullmatch(r"\w+,(ASC|DESC)", req.url.params["sort"]), (tool, req.url.params)
             assert req.headers["Authorization"] == "key-1"
     server._client = None
 

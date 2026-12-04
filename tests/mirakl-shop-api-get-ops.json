@@ -1,11 +1,13 @@
 {
  "A01": {
+  "pagination": null,
   "path": "/api/account",
   "query": [
    "shop_id"
   ]
  },
  "A21": {
+  "pagination": null,
   "path": "/api/account/statistics",
   "query": [
    "periods",
@@ -14,6 +16,7 @@
   ]
  },
  "AF01": {
+  "pagination": null,
   "path": "/api/additional_fields",
   "query": [
    "entities",
@@ -21,18 +24,21 @@
   ]
  },
  "CH11": {
+  "pagination": null,
   "path": "/api/channels",
   "query": [
    "shop_id"
   ]
  },
  "CUR01": {
+  "pagination": null,
   "path": "/api/currencies",
   "query": [
    "shop_id"
   ]
  },
  "DO01": {
+  "pagination": null,
   "path": "/api/documents",
   "query": [
    "entities",
@@ -40,6 +46,7 @@
   ]
  },
  "DR11": {
+  "pagination": "seek",
   "path": "/api/document-request/requests",
   "query": [
    "id",
@@ -63,12 +70,14 @@
   ]
  },
  "DR12": {
+  "pagination": "seek",
   "path": "/api/document-request/{document_request_id}/lines",
   "query": [
    "shop_id"
   ]
  },
  "DR73": {
+  "pagination": null,
   "path": "/api/document-request/documents/download",
   "query": [
    "document_request_id",
@@ -80,6 +89,7 @@
   ]
  },
  "H11": {
+  "pagination": null,
   "path": "/api/hierarchies",
   "query": [
    "hierarchy",
@@ -88,6 +98,7 @@
   ]
  },
  "IV01": {
+  "pagination": "offset",
   "path": "/api/invoices",
   "query": [
    "currency",
@@ -103,18 +114,21 @@
   ]
  },
  "IV02": {
+  "pagination": null,
   "path": "/api/invoices/{accounting_document_id}",
   "query": [
    "shop_id"
   ]
  },
  "L01": {
+  "pagination": null,
   "path": "/api/locales",
   "query": [
    "shop_id"
   ]
  },
  "M01": {
+  "pagination": "offset",
   "path": "/api/messages",
   "query": [
    "customer_id",
@@ -127,12 +141,14 @@
   ]
  },
  "M10": {
+  "pagination": null,
   "path": "/api/inbox/threads/{thread_id}",
   "query": [
    "shop_id"
   ]
  },
  "M11": {
+  "pagination": "seek",
   "path": "/api/inbox/threads",
   "query": [
    "entity_type",
@@ -144,24 +160,28 @@
   ]
  },
  "M13": {
+  "pagination": null,
   "path": "/api/inbox/threads/{attachment_id}/download",
   "query": [
    "shop_id"
   ]
  },
  "OF02": {
+  "pagination": null,
   "path": "/api/offers/imports/{import}",
   "query": [
    "shop_id"
   ]
  },
  "OF03": {
+  "pagination": null,
   "path": "/api/offers/imports/{import}/error_report",
   "query": [
    "shop_id"
   ]
  },
  "OF04": {
+  "pagination": "seek",
   "path": "/api/offers/imports",
   "query": [
    "start_date",
@@ -173,6 +193,7 @@
   ]
  },
  "OF21": {
+  "pagination": "offset",
   "path": "/api/offers",
   "query": [
    "offer_state_codes",
@@ -185,6 +206,7 @@
   ]
  },
  "OF22": {
+  "pagination": null,
   "path": "/api/offers/{offer}",
   "query": [
    "pricing_channel_code",
@@ -193,12 +215,14 @@
   ]
  },
  "OF26": {
+  "pagination": null,
   "path": "/api/offers/{offer}/quantity",
   "query": [
    "shop_id"
   ]
  },
  "OF51": {
+  "pagination": null,
   "path": "/api/offers/export",
   "query": [
    "last_request_date",
@@ -210,24 +234,28 @@
   ]
  },
  "OF53": {
+  "pagination": null,
   "path": "/api/offers/export/async/status/{tracking_id}",
   "query": [
    "shop_id"
   ]
  },
  "OF54": {
+  "pagination": null,
   "path": "/dynamic-url/The+URL+is+retrieved+from+OF53+output/OF54",
   "query": [
    "shop_id"
   ]
  },
  "OF61": {
+  "pagination": null,
   "path": "/api/offers/states",
   "query": [
    "shop_id"
   ]
  },
  "OR11": {
+  "pagination": "offset",
   "path": "/api/orders",
   "query": [
    "order_ids",
@@ -249,24 +277,28 @@
   ]
  },
  "OR12": {
+  "pagination": null,
   "path": "/api/orders/{order_id}",
   "query": [
    "shop_id"
   ]
  },
  "OR14": {
+  "pagination": null,
   "path": "/api/orders/async-export/status/{tracking_id}",
   "query": [
    "shop_id"
   ]
  },
  "OR15": {
+  "pagination": null,
   "path": "/dynamic-url/The+URL+is+retrieved+from+OR14+output/OR15",
   "query": [
    "shop_id"
   ]
  },
  "OR41": {
+  "pagination": "offset",
   "path": "/api/orders/{order_id}/messages",
   "query": [
    "received",
@@ -274,12 +306,14 @@
   ]
  },
  "OR51": {
+  "pagination": null,
   "path": "/api/orders/{order_id}/evaluation",
   "query": [
    "shop_id"
   ]
  },
  "OR72": {
+  "pagination": null,
   "path": "/api/orders/documents",
   "query": [
    "order_ids",
@@ -287,6 +321,7 @@
   ]
  },
  "OR73": {
+  "pagination": null,
   "path": "/api/orders/documents/download",
   "query": [
    "order_ids",
@@ -296,12 +331,14 @@
   ]
  },
  "OR75": {
+  "pagination": null,
   "path": "/api/orders/taxes",
   "query": [
    "shop_id"
   ]
  },
  "P11": {
+  "pagination": "offset",
   "path": "/api/products/offers",
   "query": [
    "product_ids",
@@ -318,6 +355,7 @@
   ]
  },
  "P31": {
+  "pagination": null,
   "path": "/api/products",
   "query": [
    "product_references",
@@ -326,36 +364,42 @@
   ]
  },
  "P42": {
+  "pagination": null,
   "path": "/api/products/imports/{import}",
   "query": [
    "shop_id"
   ]
  },
  "P44": {
+  "pagination": null,
   "path": "/api/products/imports/{import}/error_report",
   "query": [
    "shop_id"
   ]
  },
  "P45": {
+  "pagination": null,
   "path": "/api/products/imports/{import}/new_product_report",
   "query": [
    "shop_id"
   ]
  },
  "P46": {
+  "pagination": null,
   "path": "/api/products/imports/{import}/transformed_file",
   "query": [
    "shop_id"
   ]
  },
  "P47": {
+  "pagination": null,
   "path": "/api/products/imports/{import}/transformation_error_report",
   "query": [
    "shop_id"
   ]
  },
  "P51": {
+  "pagination": "offset",
   "path": "/api/products/imports",
   "query": [
    "last_request_date",
@@ -365,12 +409,14 @@
   ]
  },
  "PC01": {
+  "pagination": null,
   "path": "/api/platform/configuration",
   "query": [
    "shop_id"
   ]
  },
  "PL11": {
+  "pagination": "seek",
   "path": "/api/picklists",
   "query": [
    "pickrun_code",
@@ -383,6 +429,7 @@
   ]
  },
  "PM11": {
+  "pagination": null,
   "path": "/api/products/attributes",
   "query": [
    "hierarchy",
@@ -393,6 +440,7 @@
   ]
  },
  "PR01": {
+  "pagination": "offset",
   "path": "/api/promotions",
   "query": [
    "ids",
@@ -411,6 +459,7 @@
   ]
  },
  "PRI02": {
+  "pagination": "seek",
   "path": "/api/offers/pricing/imports",
   "query": [
    "import_id",
@@ -422,48 +471,56 @@
   ]
  },
  "PRI03": {
+  "pagination": null,
   "path": "/api/offers/pricing/imports/{import_id}/error_report",
   "query": [
    "shop_id"
   ]
  },
  "RE01": {
+  "pagination": null,
   "path": "/api/reasons",
   "query": [
    "shop_id"
   ]
  },
  "RE02": {
+  "pagination": null,
   "path": "/api/reasons/{reason_type}",
   "query": [
    "shop_id"
   ]
  },
  "RE11": {
+  "pagination": null,
   "path": "/api/reasons/incident_open",
   "query": [
    "shop_id"
   ]
  },
  "RE12": {
+  "pagination": null,
   "path": "/api/reasons/incident_close",
   "query": [
    "shop_id"
   ]
  },
  "RE14": {
+  "pagination": null,
   "path": "/api/reasons/messaging",
   "query": [
    "shop_id"
   ]
  },
  "RO02": {
+  "pagination": null,
   "path": "/api/users/shops/roles",
   "query": [
    "shop_id"
   ]
  },
  "RT11": {
+  "pagination": "seek",
   "path": "/api/returns",
   "query": [
    "return_id",
@@ -480,6 +537,7 @@
   ]
  },
  "RT12": {
+  "pagination": "seek",
   "path": "/api/returns/items_to_return",
   "query": [
    "order_commercial_id",
@@ -488,6 +546,7 @@
   ]
  },
  "RT52": {
+  "pagination": "seek",
   "path": "/api/returns/return-labels",
   "query": [
    "return_id",
@@ -500,12 +559,14 @@
   ]
  },
  "S30": {
+  "pagination": null,
   "path": "/api/shops/documents",
   "query": [
    "shop_id"
   ]
  },
  "S31": {
+  "pagination": null,
   "path": "/api/shops/documents/download",
   "query": [
    "document_ids",
@@ -514,6 +575,7 @@
   ]
  },
  "SBC11": {
+  "pagination": "seek",
   "path": "/api/seller-billing-cycles",
   "query": [
    "currency",
@@ -526,36 +588,42 @@
   ]
  },
  "SH11": {
+  "pagination": null,
   "path": "/api/shipping/zones",
   "query": [
    "shop_id"
   ]
  },
  "SH12": {
+  "pagination": null,
   "path": "/api/shipping/types",
   "query": [
    "shop_id"
   ]
  },
  "SH21": {
+  "pagination": null,
   "path": "/api/shipping/carriers",
   "query": [
    "shop_id"
   ]
  },
  "SH31": {
+  "pagination": null,
   "path": "/api/shipping/logistic_classes",
   "query": [
    "shop_id"
   ]
  },
  "SH42": {
+  "pagination": null,
   "path": "/api/shipping/configuration/shop",
   "query": [
    "shop_id"
   ]
  },
  "SH52": {
+  "pagination": null,
   "path": "/api/shipping/charges/shop",
   "query": [
    "overridden_by_shop",
@@ -563,6 +631,7 @@
   ]
  },
  "ST11": {
+  "pagination": "seek",
   "path": "/api/shipments",
   "query": [
    "order_id",
@@ -574,6 +643,7 @@
   ]
  },
  "ST12": {
+  "pagination": "seek",
   "path": "/api/shipments/items_to_ship",
   "query": [
    "order_id",
@@ -584,6 +654,7 @@
   ]
  },
  "ST42": {
+  "pagination": "seek",
   "path": "/api/shipments/shipping-labels/rates",
   "query": [
    "shipment_id",
@@ -596,6 +667,7 @@
   ]
  },
  "ST52": {
+  "pagination": "seek",
   "path": "/api/shipments/shipping-labels",
   "query": [
    "shipment_id",
@@ -608,18 +680,21 @@
   ]
  },
  "STO02": {
+  "pagination": null,
   "path": "/api/offers/stock/imports/{import_id}/status",
   "query": [
    "shop_id"
   ]
  },
  "STO03": {
+  "pagination": null,
   "path": "/api/offers/stock/imports/{import_id}/error_report",
   "query": [
    "shop_id"
   ]
  },
  "TL02": {
+  "pagination": "seek",
   "path": "/api/sellerpayment/transactions_logs",
   "query": [
    "seller_billing_cycle_id",
@@ -643,12 +718,14 @@
   ]
  },
  "TL04": {
+  "pagination": null,
   "path": "/api/sellerpayment/transactions_logs/async/status/{tracking_id}",
   "query": [
    "shop_id"
   ]
  },
  "TL05": {
+  "pagination": null,
   "path": "/dynamic-url/The+URL+is+retrieved+from+TL04+output/TL05",
   "query": [
    "file",
@@ -656,12 +733,14 @@
   ]
  },
  "V01": {
+  "pagination": null,
   "path": "/api/version",
   "query": [
    "shop_id"
   ]
  },
  "VL11": {
+  "pagination": null,
   "path": "/api/values_lists",
   "query": [
    "code",
