@@ -36,7 +36,16 @@ def strip_pii(obj: Any) -> Any:
     return obj
 
 
-class MiraklError(RuntimeError):
+try:  # mcp >= 2 only shows the message of a ToolError to the client
+    from mcp.server.mcpserver.exceptions import ToolError as _Base
+except ImportError:  # mcp 1.x
+    try:
+        from mcp.server.fastmcp.exceptions import ToolError as _Base
+    except ImportError:
+        _Base = RuntimeError
+
+
+class MiraklError(_Base):
     pass
 
 
