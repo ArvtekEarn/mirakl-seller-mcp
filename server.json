@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ArvtekEarn/mirakl-seller-mcp",
-  "description": "Read-only seller data on Mirakl marketplaces (Decathlon, Carrefour, Leroy Merlin...). Buyer PII stripped.",
+  "description": "Read-only seller data on Mirakl marketplaces (Decathlon, Carrefour...), buyer PII stripped",
   "repository": {"url": "https://github.com/ArvtekEarn/mirakl-seller-mcp", "source": "github"},
   "version": "0.1.0",
   "packages": [
