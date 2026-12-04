@@ -1,0 +1,671 @@
+{
+ "A01": {
+  "path": "/api/account",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "A21": {
+  "path": "/api/account/statistics",
+  "query": [
+   "periods",
+   "channel_code",
+   "shop_id"
+  ]
+ },
+ "AF01": {
+  "path": "/api/additional_fields",
+  "query": [
+   "entities",
+   "shop_id"
+  ]
+ },
+ "CH11": {
+  "path": "/api/channels",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "CUR01": {
+  "path": "/api/currencies",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "DO01": {
+  "path": "/api/documents",
+  "query": [
+   "entities",
+   "shop_id"
+  ]
+ },
+ "DR11": {
+  "path": "/api/document-request/requests",
+  "query": [
+   "id",
+   "document_number",
+   "date_created_from",
+   "date_created_to",
+   "last_updated_from",
+   "last_updated_to",
+   "issue_date_from",
+   "issue_date_to",
+   "state",
+   "type",
+   "issuer_type",
+   "entity_id",
+   "entity_type",
+   "shop_billing_cycle_id",
+   "shop_billing_cycle_from",
+   "shop_billing_cycle_to",
+   "payment_state",
+   "shop_id"
+  ]
+ },
+ "DR12": {
+  "path": "/api/document-request/{document_request_id}/lines",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "DR73": {
+  "path": "/api/document-request/documents/download",
+  "query": [
+   "document_request_id",
+   "document_id",
+   "document_format",
+   "entity_id",
+   "entity_type",
+   "shop_id"
+  ]
+ },
+ "H11": {
+  "path": "/api/hierarchies",
+  "query": [
+   "hierarchy",
+   "max_level",
+   "shop_id"
+  ]
+ },
+ "IV01": {
+  "path": "/api/invoices",
+  "query": [
+   "currency",
+   "end_date",
+   "invoice_id",
+   "issuing_user_types",
+   "pay_out_psp_codes",
+   "payment_status",
+   "seller_billing_cycle_id",
+   "start_date",
+   "type",
+   "shop_id"
+  ]
+ },
+ "IV02": {
+  "path": "/api/invoices/{accounting_document_id}",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "L01": {
+  "path": "/api/locales",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "M01": {
+  "path": "/api/messages",
+  "query": [
+   "customer_id",
+   "received",
+   "order_id",
+   "offer_id",
+   "start_date",
+   "end_date",
+   "shop_id"
+  ]
+ },
+ "M10": {
+  "path": "/api/inbox/threads/{thread_id}",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "M11": {
+  "path": "/api/inbox/threads",
+  "query": [
+   "entity_type",
+   "entity_id",
+   "updated_since",
+   "with_messages",
+   "channel_codes",
+   "shop_id"
+  ]
+ },
+ "M13": {
+  "path": "/api/inbox/threads/{attachment_id}/download",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OF02": {
+  "path": "/api/offers/imports/{import}",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OF03": {
+  "path": "/api/offers/imports/{import}/error_report",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OF04": {
+  "path": "/api/offers/imports",
+  "query": [
+   "start_date",
+   "end_date",
+   "status",
+   "mode",
+   "origins",
+   "shop_id"
+  ]
+ },
+ "OF21": {
+  "path": "/api/offers",
+  "query": [
+   "offer_state_codes",
+   "sku",
+   "product_id",
+   "favorite",
+   "pricing_channel_code",
+   "pricing_customer_organization_id",
+   "shop_id"
+  ]
+ },
+ "OF22": {
+  "path": "/api/offers/{offer}",
+  "query": [
+   "pricing_channel_code",
+   "pricing_customer_organization_id",
+   "shop_id"
+  ]
+ },
+ "OF26": {
+  "path": "/api/offers/{offer}/quantity",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OF51": {
+  "path": "/api/offers/export",
+  "query": [
+   "last_request_date",
+   "channel_codes",
+   "shipping_zones",
+   "include_inactive_offers",
+   "include_fields",
+   "shop_id"
+  ]
+ },
+ "OF53": {
+  "path": "/api/offers/export/async/status/{tracking_id}",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OF54": {
+  "path": "/dynamic-url/The+URL+is+retrieved+from+OF53+output/OF54",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OF61": {
+  "path": "/api/offers/states",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OR11": {
+  "path": "/api/orders",
+  "query": [
+   "order_ids",
+   "order_references_for_customer",
+   "order_references_for_seller",
+   "order_state_codes",
+   "channel_codes",
+   "only_null_channel",
+   "start_date",
+   "end_date",
+   "start_update_date",
+   "end_update_date",
+   "customer_debited",
+   "payment_workflow",
+   "has_incident",
+   "fulfillment_center_code",
+   "order_tax_mode",
+   "shop_id"
+  ]
+ },
+ "OR12": {
+  "path": "/api/orders/{order_id}",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OR14": {
+  "path": "/api/orders/async-export/status/{tracking_id}",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OR15": {
+  "path": "/dynamic-url/The+URL+is+retrieved+from+OR14+output/OR15",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OR41": {
+  "path": "/api/orders/{order_id}/messages",
+  "query": [
+   "received",
+   "shop_id"
+  ]
+ },
+ "OR51": {
+  "path": "/api/orders/{order_id}/evaluation",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "OR72": {
+  "path": "/api/orders/documents",
+  "query": [
+   "order_ids",
+   "shop_id"
+  ]
+ },
+ "OR73": {
+  "path": "/api/orders/documents/download",
+  "query": [
+   "order_ids",
+   "document_ids",
+   "document_codes",
+   "shop_id"
+  ]
+ },
+ "OR75": {
+  "path": "/api/orders/taxes",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "P11": {
+  "path": "/api/products/offers",
+  "query": [
+   "product_ids",
+   "product_references",
+   "offer_state_codes",
+   "all_offers",
+   "channel_codes",
+   "all_channels",
+   "pricing_channel_code",
+   "pricing_customer_organization_id",
+   "shipping_zones",
+   "all_shipping_zones",
+   "shop_id"
+  ]
+ },
+ "P31": {
+  "path": "/api/products",
+  "query": [
+   "product_references",
+   "products",
+   "shop_id"
+  ]
+ },
+ "P42": {
+  "path": "/api/products/imports/{import}",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "P44": {
+  "path": "/api/products/imports/{import}/error_report",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "P45": {
+  "path": "/api/products/imports/{import}/new_product_report",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "P46": {
+  "path": "/api/products/imports/{import}/transformed_file",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "P47": {
+  "path": "/api/products/imports/{import}/transformation_error_report",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "P51": {
+  "path": "/api/products/imports",
+  "query": [
+   "last_request_date",
+   "status",
+   "has_transformed_file",
+   "shop_id"
+  ]
+ },
+ "PC01": {
+  "path": "/api/platform/configuration",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "PL11": {
+  "path": "/api/picklists",
+  "query": [
+   "pickrun_code",
+   "pickup_date_min",
+   "pickup_date_max",
+   "picklist_id",
+   "picklist_state",
+   "order_line_id",
+   "shop_id"
+  ]
+ },
+ "PM11": {
+  "path": "/api/products/attributes",
+  "query": [
+   "hierarchy",
+   "max_level",
+   "all_operator_attributes",
+   "with_roles",
+   "shop_id"
+  ]
+ },
+ "PR01": {
+  "path": "/api/promotions",
+  "query": [
+   "ids",
+   "types",
+   "states",
+   "ending_after",
+   "starting_before",
+   "date_created_from",
+   "date_created_to",
+   "last_request_date",
+   "locale",
+   "trigger_offer_ids",
+   "reward_offer_ids",
+   "channel_codes",
+   "shop_id"
+  ]
+ },
+ "PRI02": {
+  "path": "/api/offers/pricing/imports",
+  "query": [
+   "import_id",
+   "start_date",
+   "end_date",
+   "status",
+   "origins",
+   "shop_id"
+  ]
+ },
+ "PRI03": {
+  "path": "/api/offers/pricing/imports/{import_id}/error_report",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "RE01": {
+  "path": "/api/reasons",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "RE02": {
+  "path": "/api/reasons/{reason_type}",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "RE11": {
+  "path": "/api/reasons/incident_open",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "RE12": {
+  "path": "/api/reasons/incident_close",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "RE14": {
+  "path": "/api/reasons/messaging",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "RO02": {
+  "path": "/api/users/shops/roles",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "RT11": {
+  "path": "/api/returns",
+  "query": [
+   "return_id",
+   "return_state",
+   "return_creation_date_from",
+   "return_creation_date_to",
+   "return_last_updated_from",
+   "return_last_updated_to",
+   "order_commercial_id",
+   "order_line_id",
+   "return_rma",
+   "customer_id",
+   "shop_id"
+  ]
+ },
+ "RT12": {
+  "path": "/api/returns/items_to_return",
+  "query": [
+   "order_commercial_id",
+   "order_line_id",
+   "shop_id"
+  ]
+ },
+ "RT52": {
+  "path": "/api/returns/return-labels",
+  "query": [
+   "return_id",
+   "label_state",
+   "date_created_from",
+   "date_created_to",
+   "last_updated_from",
+   "last_updated_to",
+   "shop_id"
+  ]
+ },
+ "S30": {
+  "path": "/api/shops/documents",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "S31": {
+  "path": "/api/shops/documents/download",
+  "query": [
+   "document_ids",
+   "type_codes",
+   "shop_id"
+  ]
+ },
+ "SBC11": {
+  "path": "/api/seller-billing-cycles",
+  "query": [
+   "currency",
+   "end_date",
+   "id",
+   "pay_out_psp_code",
+   "pay_out_state",
+   "start_date",
+   "shop_id"
+  ]
+ },
+ "SH11": {
+  "path": "/api/shipping/zones",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "SH12": {
+  "path": "/api/shipping/types",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "SH21": {
+  "path": "/api/shipping/carriers",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "SH31": {
+  "path": "/api/shipping/logistic_classes",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "SH42": {
+  "path": "/api/shipping/configuration/shop",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "SH52": {
+  "path": "/api/shipping/charges/shop",
+  "query": [
+   "overridden_by_shop",
+   "shop_id"
+  ]
+ },
+ "ST11": {
+  "path": "/api/shipments",
+  "query": [
+   "order_id",
+   "shipment_state_code",
+   "shipment_customer_debit_state_code",
+   "last_updated_from",
+   "last_updated_to",
+   "shop_id"
+  ]
+ },
+ "ST12": {
+  "path": "/api/shipments/items_to_ship",
+  "query": [
+   "order_id",
+   "fulfillment_center_code",
+   "shipping_date_from",
+   "shipping_date_to",
+   "shop_id"
+  ]
+ },
+ "ST42": {
+  "path": "/api/shipments/shipping-labels/rates",
+  "query": [
+   "shipment_id",
+   "label_rate_state",
+   "date_created_from",
+   "date_created_to",
+   "last_updated_from",
+   "last_updated_to",
+   "shop_id"
+  ]
+ },
+ "ST52": {
+  "path": "/api/shipments/shipping-labels",
+  "query": [
+   "shipment_id",
+   "label_state",
+   "date_created_from",
+   "date_created_to",
+   "last_updated_from",
+   "last_updated_to",
+   "shop_id"
+  ]
+ },
+ "STO02": {
+  "path": "/api/offers/stock/imports/{import_id}/status",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "STO03": {
+  "path": "/api/offers/stock/imports/{import_id}/error_report",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "TL02": {
+  "path": "/api/sellerpayment/transactions_logs",
+  "query": [
+   "seller_billing_cycle_id",
+   "date_created_from",
+   "date_created_to",
+   "transaction_date_from",
+   "transaction_date_to",
+   "last_updated_from",
+   "payment_state",
+   "transaction_type",
+   "accounting_document_number",
+   "order_id",
+   "order_line_id",
+   "order_reference_for_customer",
+   "order_reference_for_seller",
+   "accounting_document_id",
+   "shop_model",
+   "pay_out_psp_codes",
+   "other_reference",
+   "shop_id"
+  ]
+ },
+ "TL04": {
+  "path": "/api/sellerpayment/transactions_logs/async/status/{tracking_id}",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "TL05": {
+  "path": "/dynamic-url/The+URL+is+retrieved+from+TL04+output/TL05",
+  "query": [
+   "file",
+   "shop_id"
+  ]
+ },
+ "V01": {
+  "path": "/api/version",
+  "query": [
+   "shop_id"
+  ]
+ },
+ "VL11": {
+  "path": "/api/values_lists",
+  "query": [
+   "code",
+   "shop_id"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ArvtekEarn/mirakl-seller-mcp",
+  "description": "Read-only seller data on Mirakl marketplaces (Decathlon, Carrefour, Leroy Merlin...). Buyer PII stripped.",
+  "repository": {"url": "https://github.com/ArvtekEarn/mirakl-seller-mcp", "source": "github"},
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mirakl-seller-mcp",
+      "version": "0.1.0",
+      "transport": {"type": "stdio"},
+      "environmentVariables": [
+        {"name": "MIRAKL_URL", "description": "Your marketplace's Mirakl URL, e.g. https://xxxx.mirakl.net", "isRequired": false, "isSecret": false},
+        {"name": "MIRAKL_API_KEY", "description": "Shop API key (back office > My user settings > API key)", "isRequired": false, "isSecret": true},
+        {"name": "MIRAKL_MARKETPLACES", "description": "Several marketplaces: comma list; then MIRAKL_<NAME>_URL / _API_KEY", "isRequired": false, "isSecret": false}
+      ]
+    }
+  ]
+}

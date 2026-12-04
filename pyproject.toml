@@ -1,0 +1,35 @@
+[project]
+name = "mirakl-seller-mcp"
+version = "0.1.0"
+description = "Read-only, privacy-first MCP server for Mirakl marketplace sellers (Decathlon, Carrefour, Leroy Merlin, Fnac Darty...): ask Claude about your orders, offers, returns, messages and payouts"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2", "httpx>=0.27"]
+license = {text = "MIT"}
+authors = [{name = "ArvtekEarn"}]
+keywords = ["mcp", "mirakl", "marketplace", "seller", "claude", "model-context-protocol", "ecommerce", "decathlon", "carrefour", "leroy-merlin", "fnac"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Office/Business",
+  "Natural Language :: French",
+  "Natural Language :: English",
+]
+
+[project.urls]
+Homepage = "https://github.com/ArvtekEarn/mirakl-seller-mcp"
+Issues = "https://github.com/ArvtekEarn/mirakl-seller-mcp/issues"
+
+[project.scripts]
+mirakl-seller-mcp = "mirakl_mcp.server:main"
+
+[project.optional-dependencies]
+test = ["pytest", "respx"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["mirakl_mcp"]
